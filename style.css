@@ -1,0 +1,52 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #4682b4;
+    color: white;
+    padding: 20px 0;
+}
+
+header span {
+    font-style: italic;
+    color: #ffeb3b;
+}
+
+.image-section img {
+    max-width: 300px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.image-section figcaption {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.tribute-text {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    text-align: left;
+}
+
+.tribute-text h2 {
+    color: #4682b4;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    padding: 15px 0;
+}
+footer a {
+    color: #ffeb3b;
+    text-decoration: none;
+}
